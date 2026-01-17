@@ -1,0 +1,8 @@
+<h2>שיעור 8</h2>
+
+<button (click)="getList()">Get List</button>
+<button (click)="getTimeoutPromise()">Get Timeout Promise (3s)</button>
+
+<div *ngFor="let s of list">
+  <h4>{{s.name}} - {{s.mark}}</h4>
+</div>

@@ -1,0 +1,32 @@
+<p>parent works!</p>
+
+{{sum}}
+<!-- הצגת סכום כל השניות שנמדדו מכל הילדים כאשר נלחץ Stop -->
+<div style="margin: 10px; padding: 8px; background: #eef; display: inline-block;">
+    סך שניות שהטיימר פעל (סה"כ): {{sum_of_second}}
+</div>
+<!-- <app-child [nameChild]="nameParent1" ></app-child>
+<app-child [nameChild]="nameParent2"></app-child>
+<app-child [nameChild]="nameParent3"></app-child> -->
+
+<table border="1">
+    <tr>
+        <td>תאור</td>
+        <td>סטאטוס</td>
+        <td>דחיפות</td>
+    </tr>
+    <tr  *ngFor="let task of listTask">
+        <td>{{task.description}}</td>
+        <td>{{task.status}}</td>
+        <td>{{task.isUgercy}}</td>
+       
+    </tr>
+</table>
+<!-- קבלת הארוע מהבן בקישור לשם פרמטר הפלט של הבן ושליחת הפרמטר לפונקציה -->
+<app-child style="background-color: coral;" *ngFor="let task of listTask" 
+[taskDetails]="task" [nameChild]="nameParent3"
+ (dataToParent)="receiveFromChild($event)"
+ (setStatus)="changeStatus($event)"
+ (timeOfTimer)="/* live per-second value available here if needed */"
+ (timerStopped)="onTimerStopped($event)"
+></app-child>

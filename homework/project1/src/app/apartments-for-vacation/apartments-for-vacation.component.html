@@ -1,0 +1,25 @@
+<div class="page-header">
+  <h1>✈️ דירות לנופש</h1>
+  <p>בחרו דירה מרגיעה לחופשה הבאה שלכם</p>
+</div>
+
+<div class="table-wrapper">
+  <table class="modern-table">
+    <thead>
+      <tr>
+        <th>📍 כתובת</th>
+        <th>💰 מחיר ללילה</th>
+        <th>📐 גודל (מ"ר)</th>
+        <th>🛏️ חדרים</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let apartment of apartmentsForVacation">
+        <td>{{ apartment.address }}</td>
+        <td class="price">₪ {{ apartment.price }}</td>
+        <td>{{ apartment.size }}</td>
+        <td class="rooms">{{ apartment.rooms }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>

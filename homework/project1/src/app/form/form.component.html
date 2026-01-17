@@ -1,0 +1,16 @@
+
+<form [formGroup]="visitForm">
+    <input type="text" formControlName="date" placeholder="תאריך"><br><br>
+    <input type="text" formControlName="customerName" placeholder="שם המזמין"><br><br>
+    <input type="text" formControlName="address" placeholder="כתובת"><br><br>
+    <input type="text" formControlName="city" placeholder="עיר"><br><br>
+    <input type="text" formControlName="phonNumber" placeholder="טלפון"><br><br>
+    <select (click)="isNew()"name="reason" id="reason" formControlName="reason"><br><br>
+<option value="">התקנת מוצר חדש</option>
+<option value="">תקלה בתקופת אחראיות החברה</option>
+<option value="">תקלה לאחר תקופת אחראיות</option>
+    </select><br><br>
+    <input type="text" formControlName="billNumber" placeholder="מספר חשבונית"><br><br>
+    <input type="text" formControlName="problemDesciption" placeholder="תיאור תקלה"><br><br>
+    <button type="submit" (click)="isValid()">שלח</button>
+</form>

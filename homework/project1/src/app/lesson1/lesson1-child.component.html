@@ -1,0 +1,10 @@
+<div [ngStyle]="{'background-color':taskDetails.status == 'חדש' ? 'green': taskDetails.status == 'בביצוע'? 'yellow' : 'gray'}" 
+style="background-color: aqua; margin: 10px;width: 200px;height: 220px; float: right;text-align: center;padding:8px;">
+    <h3>{{nameChild}}</h3> 
+
+    <h4>{{taskDetails.description}}</h4>
+    <h5>{{taskDetails.status}}</h5>
+    <p>דחוף?</p>
+        <p *ngIf="taskDetails.isUgercy == true">כן</p>
+        <p *ngIf="taskDetails.isUgercy == false">לא</p>
+</div>

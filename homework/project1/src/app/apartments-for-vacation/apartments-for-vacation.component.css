@@ -1,0 +1,175 @@
+/* Modern Page Design */
+:host {
+  display: block;
+  padding: 2rem;
+  background: linear-gradient(135deg, #f9fafb 0%, #f3f4f6 100%);
+  min-height: 100vh;
+}
+
+.page-header {
+  text-align: center;
+  margin-bottom: 3rem;
+  animation: fadeInDown 0.6s ease;
+}
+
+.page-header h1 {
+  font-size: 2.5rem;
+  color: #1f2937;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+.page-header p {
+  font-size: 1.1rem;
+  color: #6b7280;
+  margin: 0;
+}
+
+/* Table Container */
+.table-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 2rem 0;
+  animation: fadeInUp 0.6s ease;
+}
+
+/* Modern Table Styling */
+.modern-table {
+  width: 100%;
+  max-width: 1000px;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e5e7eb;
+}
+
+.modern-table thead {
+  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+  color: white;
+}
+
+.modern-table thead th {
+  padding: 1.25rem 1.5rem;
+  text-align: center;
+  font-weight: 600;
+  font-size: 0.95rem;
+  letter-spacing: 0.5px;
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.modern-table thead th:last-child {
+  border-right: none;
+}
+
+.modern-table tbody tr {
+  border-bottom: 1px solid #e5e7eb;
+  transition: all 0.3s ease;
+}
+
+.modern-table tbody tr.even {
+  background-color: #f9fafb;
+}
+
+.modern-table tbody tr:hover {
+  background-color: #fffbeb;
+  transform: scale(1.01);
+  box-shadow: inset 0 0 8px rgba(245, 158, 11, 0.05);
+}
+
+.modern-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.modern-table td {
+  padding: 1.25rem 1.5rem;
+  text-align: center;
+  color: #374151;
+  font-size: 0.95rem;
+}
+
+.modern-table td:first-child {
+  text-align: right;
+  color: #1f2937;
+  font-weight: 500;
+}
+
+/* Price styling */
+.price {
+  color: #d97706 !important;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+/* Rooms styling */
+.rooms {
+  background: #fef3c7;
+  color: #b45309;
+  border-radius: 20px;
+  font-weight: 600;
+  display: inline-block;
+  min-width: 40px;
+  padding: 0.25rem 0.75rem;
+}
+
+/* Animations */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  :host {
+    padding: 1rem;
+  }
+
+  .page-header h1 {
+    font-size: 1.75rem;
+  }
+
+  .modern-table thead th,
+  .modern-table td {
+    padding: 0.75rem 0.5rem;
+    font-size: 0.85rem;
+  }
+
+  .modern-table {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .page-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .modern-table {
+    display: block;
+    overflow-x: auto;
+  }
+
+  .modern-table thead th,
+  .modern-table td {
+    padding: 0.5rem;
+    font-size: 0.75rem;
+  }
+}

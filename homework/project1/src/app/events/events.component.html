@@ -1,0 +1,20 @@
+<h2>{{title}}</h2><br>
+<button (click)="changeTitle($event)"> שנה כותרת</button><br>
+<button (click)="title='קיץ בריא'">2 שנה כותרת</button><br>
+
+
+<input type="text" [(ngModel)]="title">כותרת
+<br> 
+שליחת הארוע ע"י שליחת ה $event
+<input type="text" [(ngModel)]="text" (keyup)="keyText($event)">טקסט - ארוע
+<br> 
+<!-- ארוע בלחיצה על enter -->
+<input type="text" [(ngModel)]="text" (keyup.enter)="keyText($event)">טקסט - ארוע 
+
+str{{str}}
+
+<br><br>
+ <input type="text" (keyup)="changeMail($event)" (mouseover)="showMessage()"(mouseout)="rMessage()" (keyup.enter)="keyEnter($event)">כתובת מייל
+{{message}}{{str}}
+<button (click)=complete()>כפתור להשלמת כתובת מייל{{str}}
+

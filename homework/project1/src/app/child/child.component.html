@@ -1,0 +1,25 @@
+<div [ngStyle]="{'background-color':taskDetails.status == 'חדש' ? 'green': taskDetails.status == 'בביצוע'? 'yellow' : 'gray'}" 
+style="background-color: aqua; margin: 50px;width: 200px;height: 400; float: right;text-align: center;">
+    <!-- <p>child works!</p>-->
+    <h3>{{nameChild}}</h3> 
+
+    <h2>{{taskDetails.description}}</h2><br><br>
+    <h4>{{taskDetails.status}}</h4><br><br>
+    <p>דחוף?</p>
+        <p *ngIf="taskDetails.isUgercy == true">כן</p>
+        <p *ngIf="taskDetails.isUgercy == false">לא</p>
+        <br><br>
+        <!-- OUTPUT שליחה לקומפוננטת ההורה -->
+        <!-- <button (click)="sendToParent()">שלח להורה</button> -->
+        <button (click)="changeStatusTask()">שנה סטאטוס</button>
+        <!-- timer -->
+        <div style="background-color: rgb(222, 219, 225);margin: 25px;">
+             {{second%60}}
+            <button (click)="start()">התחל</button>
+            <button (click)="end()">אפס</button>
+            <!-- כפתור עצור ששולח להורה את משך הפעולה בשניות -->
+            <button (click)="stopAndSend()">עצור ושלח</button>
+        </div>
+    
+</div>
+

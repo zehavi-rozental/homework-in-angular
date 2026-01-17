@@ -1,0 +1,25 @@
+<div class="page-header">
+  <h1>🏠 דירות למכירה</h1>
+  <p>בחרו מהדירות המדהימות שלנו למכירה</p>
+</div>
+
+<div class="table-wrapper">
+  <table class="modern-table">
+    <thead>
+      <tr>
+        <th>📍 כתובת</th>
+        <th>💰 מחיר</th>
+        <th>📐 גודל (מ"ר)</th>
+        <th>🛏️ חדרים</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let apartment of apartmentsForSale; let i = index" [class.even]="i % 2 === 0">
+        <td>{{ apartment.address }}</td>
+        <td class="price">₪ {{ apartment.price}}</td>
+        <td>{{ apartment.size }}</td>
+        <td class="rooms">{{ apartment.rooms }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>

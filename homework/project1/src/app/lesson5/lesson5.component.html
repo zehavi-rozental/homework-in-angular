@@ -1,0 +1,4 @@
+<h2>שיעור 5</h2>
+
+<app-lesson5-child *ngFor="let task of listTask" [taskDetails]="task" [nameChild]="nameParent3"
+ (timerStopped)="onTimerStopped($event)" (setStatus)="changeStatus($event)"></app-lesson5-child>

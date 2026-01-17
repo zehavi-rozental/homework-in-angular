@@ -1,0 +1,24 @@
+<h2>שיעור 8 - סיכום שנתי</h2>
+<table>
+  <thead>
+    <tr>
+      <th>שנה</th>
+      <th>הכנסות</th>
+      <th>הוצאות</th>
+      <th>פרסום</th>
+      <th>לקוחות </th>
+      <th>מכירות</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let item of annualSummaryArray" >
+      <td>{{ item.year }}</td>
+      <td>{{ item.revenue }}</td>
+      <td>{{ item.expenses }}</td>
+      <td>{{ item.ads }}</td>
+      <td>{{ item.customers }}</td>
+      <td>{{ item.sales }}</td>
+    </tr>
+  </tbody>
+</table>
+

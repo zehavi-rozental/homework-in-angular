@@ -1,0 +1,12 @@
+<table border="1" [ngStyle]="{'font-family':'impact','width':'500px','height':'500px','text-align':'center'}">
+    <tr [ngStyle]="{'background-color':'blue'}">
+        <td>subject</td>
+        <td>mark</td>
+        <td>isPassing</td>
+    </tr>
+    <tr *ngFor="let line of marks">
+        <td>{{line.subject}}</td>
+        <td [ngStyle]="{'background-color':line.mark<60?'red':'transparent'}">{{line.mark}}</td>
+        <td>{{line.mark>60?'passed':'did not pass'}}</td>
+    </tr>
+</table>

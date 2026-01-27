@@ -1,0 +1,193 @@
+/* Modern Form Container */
+form {
+  max-width: 500px;
+  margin: 2rem auto;
+  padding: 2.5rem;
+  background: linear-gradient(135deg, #ffffff 0%, #f9fafb 100%);
+  border-radius: var(--radius-2xl);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.08),
+              0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  border: 1px solid var(--border-light);
+  backdrop-filter: blur(10px);
+  animation: slideIn 0.4s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Form Group - Label + Input */
+label {
+  display: block;
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  font-size: 0.95rem;
+  transition: var(--transition);
+  cursor: pointer;
+  position: relative;
+  padding-left: 0;
+}
+
+label:first-of-type {
+  margin-top: 0;
+}
+
+/* Input Fields */
+input {
+  width: 100%;
+  padding: 0.875rem 1.125rem;
+  margin-bottom: 1.25rem;
+  border: 2px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  font-size: 1rem;
+  color: var(--text-primary);
+  background: var(--bg-primary);
+  transition: var(--transition-fast);
+  font-family: inherit;
+  outline: none;
+}
+
+input::placeholder {
+  color: var(--text-light);
+}
+
+/* Input Focus States */
+input:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+  background: linear-gradient(135deg, #f0f9ff 0%, #ffffff 100%);
+  transform: translateY(-1px);
+}
+
+/* Input Hover State */
+input:hover:not(:focus) {
+  border-color: var(--primary-light);
+  box-shadow: var(--shadow-sm);
+}
+
+/* Directive Hover Effect - Input */
+input[appColorDirective]:hover {
+  border-right-width: 3px;
+  background-color: #ef4444;
+  border-right-color: #ef4444;
+}
+
+/* Directive Hover Effect - Label */
+label[appColorDirective]:hover {
+  color: var(--primary-color);
+  transform: translateX(2px);
+}
+
+/* Submit Button */
+button {
+  width: 100%;
+  padding: 1rem 1.5rem;
+  margin-top: 2rem;
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%);
+  color: white;
+  border: none;
+  border-radius: var(--radius-lg);
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: var(--transition);
+  box-shadow: 0 10px 20px -5px rgba(37, 99, 235, 0.3);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  position: relative;
+  overflow: hidden;
+}
+
+button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+  transition: left 0.5s;
+}
+
+button:hover::before {
+  left: 100%;
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 30px -5px rgba(37, 99, 235, 0.4);
+}
+
+button:active {
+  transform: translateY(-1px);
+  box-shadow: 0 5px 15px -3px rgba(37, 99, 235, 0.3);
+}
+
+/* Input Type Specific Styles */
+input[type="text"],
+input[type="tel"],
+input[type="email"] {
+  background: linear-gradient(135deg, #ffffff 0%, #f9fafb 100%);
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+  form {
+    padding: 1.5rem;
+    margin: 1rem;
+  }
+
+  label {
+    margin-top: 1.25rem;
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+  }
+
+  input {
+    padding: 0.75rem 1rem;
+    margin-bottom: 1rem;
+    font-size: 16px; /* Prevents zoom on iOS */
+  }
+
+  button {
+    padding: 0.875rem 1.25rem;
+    margin-top: 1.5rem;
+    font-size: 0.95rem;
+  }
+}
+
+/* Dark Mode Support */
+@media (prefers-color-scheme: dark) {
+  form {
+    background: linear-gradient(135deg, #1f2937 0%, #111827 100%);
+    border-color: #374151;
+  }
+
+  label {
+    color: #f3f4f6;
+  }
+
+  input {
+    background: #111827;
+    color: #f3f4f6;
+    border-color: #374151;
+  }
+
+  input:focus {
+    background: #1f2937;
+    border-color: var(--primary-color);
+  }
+
+  input::placeholder {
+    color: #9ca3af;
+  }
+}

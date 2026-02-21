@@ -1,8 +1,15 @@
-<!-- <nav>
-  <a routerLink="login" class="nav-link">👌להרשמה</a>
-  <a routerLink="/for-sale" class="nav-link">🏠 דירות למכירה</a>
-  <a routerLink="/for-rent" class="nav-link">🔑 דירות לשכירות</a>
-  <a routerLink="/for-vacation" class="nav-link">✈️ דירות לנופש</a>
-</nav>
-<router-outlet></router-outlet> -->
-<app-create-directive></app-create-directive>
+<!-- Example usage of the new modules/components -->
+<section>
+  <app-therapists-list></app-therapists-list>
+</section>
+
+<section>
+  <app-customers-list></app-customers-list>
+</section>
+
+<section>
+  <h3>דוגמת תור</h3>
+  <app-appointment [appointment]="exampleAppointment"></app-appointment>
+</section>
+
+<!-- <app-create-directive></app-create-directive> -->

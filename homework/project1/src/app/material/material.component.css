@@ -1,0 +1,11 @@
+/* סגנון פשוט עבור קומפוננטת Material - ניתן להרחיב לפי הצורך */
+h2 { margin-top: 0; }
+
+.selection-count {
+	font-weight: 600;
+	margin-bottom: 12px;
+}
+
+mat-list-item {
+	padding: 4px 0;
+}

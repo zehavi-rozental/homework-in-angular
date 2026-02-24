@@ -1,0 +1,21 @@
+<h2>בחירת תפריט קייטרינג</h2>
+<div class="selection-count">נבחרו {{ selectedCount }} פריטים</div>
+<button mat-raised-button color="primary">לחץ עליי</button>
+<!-- אקורדיון מקונן: פתיחה של כל כותרת מראה את הפריטים מתחתיה -->
+<mat-accordion>
+	<mat-expansion-panel *ngFor="let cat of categories">
+		<mat-expansion-panel-header>
+			<mat-panel-title>
+				{{ cat.title }}
+			</mat-panel-title>
+		</mat-expansion-panel-header>
+
+		<mat-list>
+			<mat-list-item *ngFor="let item of cat.items">
+				<mat-checkbox [checked]="item.selected" (change)="setSelected(item, $any($event).checked)">
+					{{ item.name }}
+				</mat-checkbox>
+			</mat-list-item>
+		</mat-list>
+	</mat-expansion-panel>
+</mat-accordion>
